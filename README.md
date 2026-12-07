@@ -1,6 +1,6 @@
 # uchinoko-day
 
-「うちの子日和」（https://uchinoko.day）のサイトソースです。猫との暮らしの実体験メディア。
+[うちの子日和](https://uchinoko.day) のサイトソースです。猫との暮らしの実体験メディア。
 
 ## 構成
 
